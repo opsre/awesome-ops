@@ -1,0 +1,5 @@
+kind: 安全扫描
+owner: bradley0710
+repo: shipvet
+desc: '零依赖本地优先 AI 代码与供应链安全扫描器（CLI、MCP 服务器、GitHub Action、非 root 容器），离线检测 7 大生态依赖幻觉投毒、硬编码密钥、BiDi 隐藏提示词注入、Terraform/Kubernetes/Docker Compose/GitHub Actions 配置缺陷及 GPL/AGPL 许可证风险'
+desc_en: 'Zero-dependency local-first AI code and supply-chain security scanner (CLI, MCP server, GitHub Action, non-root OCI image) that audits 7-ecosystem slopsquatting, hardcoded secrets, invisible BiDi prompt injections, Terraform/Kubernetes/Docker Compose/GitHub Actions flaws, and GPL/AGPL license risks offline'
