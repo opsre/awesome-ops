@@ -1,0 +1,5 @@
+kind: Wiki-Server
+owner: pzzaworks
+repo: pzza-docs
+desc: '基于 Next.js 和 MDX 的文档框架，支持侧边栏、站内搜索、Mermaid 图表、KaTeX 公式、多语言，并可输出 llms.txt'
+desc_en: 'MDX documentation framework for Next.js with sidebar, client-side search, Mermaid diagrams, KaTeX math, localization and llms.txt output'
