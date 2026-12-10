@@ -1,0 +1,5 @@
+kind: Dev-Tools
+owner: pzzaworks
+repo: buidl-now
+desc: '一个开发者在线工具集合，提供 JSON、YAML、SQL、XML 格式化与转换、JWT 解码、哈希、Cron 解析、UUID 生成等 100 多个工具，以及以太坊相关工具'
+desc_en: 'A collection of 100+ browser developer tools: JSON, YAML, SQL and XML formatting and conversion, JWT decoding, hashing, cron parsing, UUID generation, plus Ethereum utilities'
