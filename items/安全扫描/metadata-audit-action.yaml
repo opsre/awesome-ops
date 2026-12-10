@@ -1,0 +1,5 @@
+kind: 安全扫描
+owner: 0xDrummer
+repo: metadata-audit-action
+desc: '零上传 Node 24 GitHub Action（MIT），本地扫描仓库与 PR 中的 JPEG/PNG/WebP/AVIF/HEIC 图像，拦截 EXIF GPS 坐标、相机序列号与 AI 提示词泄露，并盘点结构化 C2PA 溯源标记（非密码学签名验证）。'
+desc_en: 'Zero-upload MIT Node 24 GitHub Action that locally audits committed JPEG, PNG, WebP, AVIF, and HEIC images for EXIF GPS leaks, camera serials, embedded AI prompt chunks, and structural C2PA/JUMBF markers (non-cryptographic).'
