@@ -1,0 +1,5 @@
+kind: Monitor
+owner: initMAX
+repo: zabbix-mcp-server
+desc: '面向 Zabbix API 的自托管 MCP 服务器：AI 助手可查询和管理主机、监控项、触发器、问题、模板和仪表盘，支持 Zabbix 5.0 至 8.0，默认只读'
+desc_en: 'Self-hosted MCP server for the Zabbix API: AI assistants query and manage hosts, items, triggers, problems, templates and dashboards. Zabbix 5.0 to 8.0, read-only by default'
