@@ -1,0 +1,5 @@
+kind: Dev-Tools
+owner: xudukongju
+repo: edgebudget
+desc: '零依赖 Cloudflare Workers/OpenNext/Vite 打包体积（level-9 gzip）、nodejs_compat polyfill、V8 冷启动与边缘陷阱预算门禁，含 CLI 与 GitHub Action'
+desc_en: 'Zero-dependency Cloudflare Workers/OpenNext/Vite bundle-size (level-9 gzip), nodejs_compat polyfill, V8 cold-start and edge-trap budget gate, with CLI and GitHub Action'
