@@ -1,0 +1,5 @@
+kind: Dev-Tools
+owner: uniqueopensource
+repo: traffic-dashboard
+desc: '归档 GitHub 仓库每日浏览量和克隆量，并生成可嵌入 README 的 SVG 仪表板。'
+desc_en: 'Archives daily GitHub repository views and clones and generates a README-ready SVG dashboard.'
