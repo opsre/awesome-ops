@@ -1,0 +1,5 @@
+kind: 内网穿透
+owner: HuChengSheng
+repo: rfrp
+desc: '用 Rust 编写的内网穿透工具，可保留原版 frps 或 frpc 单独替换另一端，内置端口映射和活动连接仪表盘。'
+desc_en: 'A Rust reverse proxy that works with existing frps or frpc deployments and includes a dashboard for port mappings and active connections.'
