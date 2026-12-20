@@ -1,0 +1,5 @@
+kind: 内网穿透
+owner: HuChengSheng
+repo: rfrp
+desc: '用 Rust 重写 frp 核心功能的高性能内网穿透工具，兼容模式支持与 frp 混合部署，原生模式优化传输性能与安全性，支持自动压缩和多用户管理，内置流量监控面板。'
+desc_en: 'High-performance Rust reverse proxy for NAT traversal. Supports mixed deployments with frp and a native mode with TLS 1.3, automatic compression, per-user controls and a traffic dashboard.'
