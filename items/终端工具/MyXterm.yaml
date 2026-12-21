@@ -1,0 +1,5 @@
+kind: 终端工具
+owner: adramelech
+repo: MyXterm
+desc: '免费开源的跨平台 SSH 客户端和连接管理器，支持 SSH/SFTP、RDP、VNC、串口、隧道，可导入 MobaXterm/PuTTY 会话，无需账号、无遥测。'
+desc_en: 'A free open-source cross-platform SSH client and connection manager with SSH/SFTP, RDP, VNC, serial and tunnels, MobaXterm/PuTTY import, no account or telemetry.'
