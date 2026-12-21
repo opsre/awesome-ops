@@ -2,4 +2,4 @@ kind: Monitor
 owner: ZerologCH
 repo: monitoring-converter
 desc: '本地优先的 Rust/WebAssembly 监控与告警配置转换工具，支持 Prometheus、Zabbix、PRTG、Grafana、Datadog 等 11 种系统互转与告警差异诊断。'
-desc_en: 'Local-first Rust/WebAssembly converter for translating monitoring and alert configs across 11 platforms including Prometheus, Zabbix, PRTG, Grafana, and Datadog with alert-loss diagnostics.'
+desc_en: 'Local-first Rust/WebAssembly converter for translating monitoring and alert configs across 11 platforms including Prometheus, Zabbix, PRTG, Grafana, and Datadog with alert-rule difference diagnostics.'
