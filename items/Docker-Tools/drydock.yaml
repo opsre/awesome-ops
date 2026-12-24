@@ -1,0 +1,5 @@
+kind: Docker-Tools
+owner: CodesWhat
+repo: drydock
+desc: '自托管的容器镜像更新监控工具，支持更新策略、审批和回滚'
+desc_en: 'Self-hosted container image update monitor with policies, approvals and rollback'
