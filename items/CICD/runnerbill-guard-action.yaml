@@ -1,0 +1,5 @@
+kind: CICD
+owner: Maffiay
+repo: runnerbill-guard-action
+desc: '零依赖 Node 24 GitHub Actions CI FinOps 静态审计 Action，内置 2026 Runner 费率表，可检测 10 类高额计费陷阱、估算月度浪费成本并生成一键修复 YAML 补丁'
+desc_en: 'Zero-dependency Node 24 GitHub Action for deterministic CI FinOps auditing of workflow YAML files with 2026 runner pricing, monthly USD waste estimates, and ready-to-apply YAML patches'
