@@ -1,0 +1,5 @@
+kind: Backup
+owner: Maffiay
+repo: backupgrid
+desc: '零外部依赖、单容器自托管多厂商备份审计看板（Node 24 + 原生 SQLite），内置 SMTP 备份邮件解析器，支持 Veeam、Proxmox、Synology、TrueNAS、Restic、Borg 与 pg_dump 静默异常告警及 30 天合规热力图'
+desc_en: 'Zero-dependency single-container self-hosted multi-vendor backup audit grid on Node 24 and native SQLite with built-in SMTP report parsing, silent-failure size-anomaly detection, and a 30-day compliance heatmap'
