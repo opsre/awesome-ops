@@ -1,0 +1,5 @@
+kind: 安全扫描
+owner: Maffiay
+repo: paypage-guard-action
+desc: '零依赖 Node 24 GitHub Action，面向 PCI-DSS v4.0.1 6.4.3 与 11.6.1 支付页面脚本清单校验、SRI/CSP 静态安全门禁及定时篡改监测'
+desc_en: 'Zero-dependency Node 24 GitHub Action for PCI-DSS v4.0.1 Req 6.4.3 and 11.6.1 payment-page script inventory, SRI and CSP linting, and scheduled tamper detection'
