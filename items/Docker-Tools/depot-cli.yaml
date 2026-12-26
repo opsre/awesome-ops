@@ -1,0 +1,5 @@
+kind: Docker-Tools
+owner: depot
+repo: cli
+desc: 'Depot 的命令行工具，在远程 BuildKit 构建机上构建容器镜像，支持持久化层缓存以及原生 x86 和 ARM 多平台构建，需要 Depot 付费账号'
+desc_en: 'Depot CLI, builds container images on remote BuildKit builders with a persistent layer cache and native x86 and ARM multi-platform builds, needs a paid Depot account'
