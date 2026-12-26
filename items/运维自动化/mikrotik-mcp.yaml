@@ -1,0 +1,5 @@
+kind: 运维自动化
+owner: mikrotik-mcp
+repo: mikrotik-mcp
+desc: '面向 MikroTik RouterOS 的 MCP 服务器，可通过 SSH 管理多台路由器、对比配置快照，并离线测试防火墙规则。'
+desc_en: 'MCP server for MikroTik RouterOS. Manage multiple routers over SSH, compare configuration snapshots and test firewall rules offline.'
