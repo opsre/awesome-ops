@@ -1,0 +1,5 @@
+kind: 运维自动化
+owner: DanielChernov7
+repo: terraform-provider-nocthost
+desc: 'NoctHost 官方 Terraform 与 OpenTofu Provider，支持通过统一账号按小时部署与管理多云及裸金属服务器'
+desc_en: 'Terraform and OpenTofu provider for NoctHost to provision and manage hourly-billed multi-cloud and bare metal servers'
