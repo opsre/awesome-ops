@@ -1,0 +1,5 @@
+kind: Monitor
+owner: Maffiay
+repo: metricguard
+desc: '零依赖离线可观测性 FinOps 静态代码检查 CLI，在合入前检测 OpenTelemetry、Prometheus、Datadog、AWS CloudWatch 与 Sentry 高基数指标爆炸并估算月度成本冲击'
+desc_en: 'Zero-dependency offline observability FinOps static linter CLI that detects high-cardinality metric explosions across OpenTelemetry, Prometheus, Datadog, AWS CloudWatch, and Sentry before merge'
