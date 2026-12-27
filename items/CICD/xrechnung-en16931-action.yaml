@@ -1,5 +1,5 @@
 kind: CICD
 owner: Liebreich-Software
 repo: xrechnung-en16931-action
-desc: '零外传 MIT 开源 GitHub Action，离线校验德国 XRechnung 3.0、ZUGFeRD 2.3/Factur-X 与欧盟 EN 16931 电子发票，支持 JSON 与 SARIF 2.1.0 输出'
-desc_en: 'Zero-egress MIT GitHub Action for offline CI validation of XRechnung 3.0, ZUGFeRD 2.3 / Factur-X PDFs, and EU EN 16931 e-invoices with JSON and SARIF 2.1.0 output'
+desc: '默认本地零外传（启用 release-gate-api-key 后会上报状态）的 MIT GitHub Action，对德国 XRechnung 3.0、ZUGFeRD 2.3/Factur-X 与欧盟 EN 16931 电子发票执行本地预检查（完整 KoSIT Schematron 需外部服务），输出 JSON 与 SARIF 2.1.0'
+desc_en: 'MIT GitHub Action (zero-egress in default local mode; enabling release-gate-api-key sends status reports) that runs offline CI pre-checks for XRechnung 3.0, ZUGFeRD 2.3 / Factur-X PDFs, and EU EN 16931 e-invoices (full KoSIT Schematron requires a separate service), with JSON and SARIF 2.1.0 output'
