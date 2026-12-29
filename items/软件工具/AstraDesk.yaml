@@ -1,0 +1,5 @@
+kind: 软件工具
+owner: Moresyl
+repo: AstraDesk
+desc: '在独立的 Windows 子会话中通过命令行或 MCP 检查窗口、读取控件并自动操作桌面应用。'
+desc_en: 'Inspect windows, read UI controls and automate desktop apps in a separate Windows child session via the CLI or MCP.'
