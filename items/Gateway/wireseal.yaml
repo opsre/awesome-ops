@@ -1,0 +1,5 @@
+kind: Gateway
+owner: arshiaxbt
+repo: wireseal
+desc: '开源 AI API 网关，统一免信用卡免费 AI 额度，支持 OpenAI、Anthropic 与 MCP 接口、0% BYOK 加价、:redact 脱敏、:zdr 隐私路由及 Ed25519 回执验证。'
+desc_en: 'Open-source AI API gateway unifying zero-card free AI tiers behind OpenAI, Anthropic, and MCP endpoints with 0% BYOK markup, RAM-only :redact scrubbing, fail-closed :zdr routing, and Ed25519 receipts.'
