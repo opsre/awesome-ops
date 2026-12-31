@@ -1,0 +1,5 @@
+kind: Database
+owner: nazozero
+repo: nazo-state
+desc: 'Rust 编写的键值数据库，支持多线程 RESP2/RESP3 服务端、嵌入式 API、WAL/RDB 持久化以及浏览器 WASM/OPFS。'
+desc_en: 'A Rust key-value database with a multithreaded RESP2/RESP3 server, embedded APIs, WAL/RDB persistence, and browser WASM/OPFS support.'
