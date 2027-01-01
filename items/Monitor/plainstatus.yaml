@@ -1,0 +1,5 @@
+kind: Monitor
+owner: anolilab
+repo: plainstatus
+desc: '开源状态页，项目还很新。Cloudflare Worker 每分钟检查一次，判断不了就显示“未知”。公告直接写成 GitHub Issue。'
+desc_en: 'A new open-source status page. A Cloudflare Worker checks every minute and shows unknown when it can''t tell. Incident posts are plain GitHub issues.'
