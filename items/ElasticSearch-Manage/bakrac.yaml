@@ -1,0 +1,5 @@
+kind: ElasticSearch-Manage
+owner: okan
+repo: bakrac
+desc: '一款基于 Tauri 构建的开源 Elasticsearch 桌面控制台（macOS），支持 Query DSL 自动补全、内联映射诊断、钥匙串凭据存储和任务取消。'
+desc_en: 'An open-source desktop console for Elasticsearch (macOS) built with Tauri, featuring Query DSL autocomplete, inline mapping diagnostics, macOS Keychain support, and request cancellation.'
