@@ -1,0 +1,5 @@
+kind: Dev-Tools
+owner: NeuralNomadsAI
+repo: CodeNomad
+desc: '面向 OpenCode V2 的开源原生 Rust 多会话桌面、Web 与移动端编程工作台（MIT），支持并行 Git worktree、多代理任务编排、MCP 服务、本地 Ollama 与 HTTPS 配对远程控制。'
+desc_en: 'Open-source native Rust multi-session desktop, web, and mobile workspace for OpenCode V2 (MIT) with parallel Git worktrees, multi-agent Missions, MCP servers, local Ollama, and HTTPS-paired remote control.'
