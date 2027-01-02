@@ -1,0 +1,5 @@
+kind: VPN
+owner: DavidVoitenko
+repo: proxy-workbench
+desc: '免费开源 VPN 和免费代理工具，支持 Windows、macOS、Linux 和 Android，并提供 Docker 和 Python CLI；公开服务器由第三方运营。'
+desc_en: 'Free, open-source VPN and free proxy toolkit for Windows, macOS, Linux and Android, with Docker and a Python CLI; public servers are run by third parties.'
