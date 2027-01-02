@@ -1,0 +1,5 @@
+kind: 性能分析
+owner: coderpan
+repo: ScrollCadence
+desc: '用于诊断 macOS 滚动输入节拍与延迟的零依赖 Swift 6 性能分析包，对比 AppKit 事件时间戳与回调到达时间。'
+desc_en: 'Zero-dependency Swift 6 package for diagnosing macOS scroll input cadence and latency, comparing AppKit event timestamps against handler timing.'
